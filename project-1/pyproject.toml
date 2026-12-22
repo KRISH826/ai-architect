@@ -1,0 +1,20 @@
+[project]
+name = "project-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sg-krishnendu-panja", email = "krishnendu.panja@sentientgeeks.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.7.1",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+project-1 = "project_1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
